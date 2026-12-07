@@ -96,7 +96,7 @@ def format_student(rec: dict) -> str:
     age = student_age(rec)
     group = rec["group"]
     gpa = rec["gpa"]
-    return f"{fio:<13} | {group:<10} | {age:<2} | GPA {gpa:<4}"
+    return f"{fio:<20} | {group:<10} | {age:<2} | GPA {gpa:<7}"
 
 def student_to_dict(rec: dict) -> dict:
     """
@@ -116,7 +116,7 @@ def student_from_dict(d: dict) -> dict:
         raise ValueError(f"Неподходящий набор ключей")
     try:
         gpa = float(d["gpa"])
-    except TypeError:
+    except ValueError:
         raise ValueError(f"Неверный тип данных gpa {d["gpa"]}")
     rec = make_student(d["fio"], d["birthdate"], d["group"], gpa)
     return rec

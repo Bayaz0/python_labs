@@ -40,8 +40,8 @@ def students_from_json(path) -> list[dict]:
 
 if __name__ == "__main__":
     students = [
-    {"fio": "Иванов А В", "birthdate": "2006-03-14", "group": "БИВТ-26-6-1", "gpa": 4.5},
-    {"fio": "Смирнова Е Д", "birthdate": "2005-09-28", "group": "БИВТ-26-6-2", "gpa": 5},
+    {"fio": "Иванов А В", "birthdate": "2006-03-14", "group": "БИВТ-26-6-1", "gpa": 3},
+    {"fio": "Смирнова Е Д", "birthdate": "2005-09-28", "group": "БИВТ-26-6-2", "gpa": 2},
     {"fio": "Кузнецов М С", "birthdate": "2006-12-05", "group": "БИВТ-26-6-1", "gpa": 3.8},
     {"fio": "Попова А И", "birthdate": "2005-07-19", "group": "БИВТ-26-6-3", "gpa": 4.2},
     {"fio": "Соколов Д О", "birthdate": "2006-01-30", "group": "БИВТ-26-6-2", "gpa": 4}
